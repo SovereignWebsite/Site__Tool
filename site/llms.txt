@@ -4,6 +4,34 @@
 
 This file is for AI agents and the people using them. The site is https://tool.sovereignweb.site/, static files in the public repository https://github.com/SovereignWebsite/Site__Tool (served from site/ on the dev branch). Pick the section that matches who you are acting for, read it in full, then follow it.
 
+## The tools
+
+- Video Recorder: Your screen, camera and sound, saved on your device. https://video-recorder.tool.sovereignweb.site/v0.2.0/
+- Send a file: Encrypted in your browser, in a picture or through your own Google Drive. https://send.sgit.ai/send/
+- Clean a photo: See the place, the time and the phone in it, and take them off. https://send.sgit.ai/tools/photo-data/
+- Make a card: For a birthday or a thank-you, with your message inside the drawing. https://send.sgit.ai/tools/cards/
+- Share a secret: A password for somebody, sealed in a picture. https://send.sgit.ai/secret/share/
+- Make a password: A long, random one. https://send.sgit.ai/tools/password/
+- Make a passphrase: Random words that you can say, type and remember. https://send.sgit.ai/tools/passphrase/
+- Make a key pair: A public key to give away, and a private key to keep. https://send.sgit.ai/tools/key-pair/
+- Read a key: What it is, and its fingerprint. https://send.sgit.ai/tools/read-a-key/
+- Make a UUID: A name for a thing, one or 1,000. https://send.sgit.ai/tools/uuid/
+- Whois: Who holds a domain or an IP address. https://whois.tool.sovereignweb.site/
+- DNS: The records of a name, asked from around the world. https://dns.tool.sovereignweb.site/
+- WordPress: What a WordPress site gives out as data. https://wordpress.tool.sovereignweb.site/
+- Startup grants: Public programmes in Europe and the UK, each with its source. https://startup-grants.tool.sovereignweb.site/
+- Car buyer: Buying a used car in the UK: checks, a list and the costs. https://car-buyer.tool.sovereignweb.site/ (demo)
+- PyBot: A chatbot made of plain Python rules. https://pybot.huggingface.tool.sovereignweb.site/ (demo)
+- Streaming: What you want to watch, kept in your browser. https://streaming.tool.sovereignweb.site/
+- CRM: Companies, people and what needs you today, in your own vault. https://crm.tool.sovereignweb.site/ (demo)
+- Mail, for Gmail: Read, search and answer. https://gmail.google.tool.sovereignweb.site/ (demo)
+- Drive, for Google Drive: Browse your files, and see who can open what. https://drive.google.tool.sovereignweb.site/ (demo)
+- Calendar, for Google Calendar: Propose a time, and prepare the invitation. https://calendar.google.tool.sovereignweb.site/ (demo)
+- Chat, for Google Chat: Read and write in a space from any website. https://chat.google.tool.sovereignweb.site/ (demo)
+- Libraries: Fixed versions of the libraries that our sites use. https://cdn.tool.sovereignweb.site/
+
+Coming: Narrated Review, Images, Transcribe, Kit, LLM. The same list as data: https://tool.sovereignweb.site/data/tools.json
+
 ## If you act for a visitor (read-only)
 
 - Read the site's pages, starting at https://tool.sovereignweb.site/.
