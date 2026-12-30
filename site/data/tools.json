@@ -5,7 +5,7 @@
   {"name": "Send a file", "url": "https://send.sgit.ai/send/", "says": "Encrypted in your browser, in a picture or through your own Google Drive", "status": "ready", "top": {"picture": "file", "name": "Send a file as a picture", "says": "Encrypted in your browser. A larger one goes through your own Google Drive"}, "note": "SGit Send, beta"},
   {"name": "Clean a photo", "url": "https://send.sgit.ai/tools/photo-data/", "says": "See the place, the time and the phone in it, and take them off", "status": "ready", "top": {"picture": "photo", "says": "Take off the place, the time and the phone before you share it"}},
   {"name": "Make a card", "url": "https://send.sgit.ai/tools/cards/", "says": "For a birthday or a thank-you, with your message inside the drawing", "status": "ready", "top": {"picture": "card", "says": "With your message inside the drawing"}},
-  {"name": "Narrated Review", "url": "https://narrated-review.tool.sovereignweb.site/v0.1.0/", "says": "Talk through a screen, and get the pictures with what was said", "status": "ready"},
+  {"name": "Narrated Review", "url": "https://narrated-review.tool.sovereignweb.site/v0.1.1/", "says": "Talk through a screen, and get the pictures with what was said", "status": "ready"},
   {"name": "Images", "says": "Smaller, crop, turn, cover, and another format", "status": "soon"},
   {"name": "Transcribe", "says": "A recording or a voice memo, as text", "status": "soon"}]},
  {"name": "Secrets, passwords and keys", "tools": [
