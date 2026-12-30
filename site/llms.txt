@@ -6,7 +6,7 @@ This file is for AI agents and the people using them. The site is https://tool.s
 
 ## The tools
 
-- Video Recorder: Your screen, camera and sound, saved on your device. https://video-recorder.tool.sovereignweb.site/v0.2.1/
+- Video Recorder: Your screen, camera and sound, saved on your device or sent. https://video-recorder.tool.sovereignweb.site/v0.2.2/
 - Send a file: Encrypted in your browser, in a picture or through your own Google Drive. https://send.sgit.ai/send/
 - Clean a photo: See the place, the time and the phone in it, and take them off. https://send.sgit.ai/tools/photo-data/
 - Make a card: For a birthday or a thank-you, with your message inside the drawing. https://send.sgit.ai/tools/cards/
